@@ -81,7 +81,7 @@ The **low (worst-case) fuel efficiency** estimate was used throughout, giving a 
 ![Revenue by vehicle model](bolt_chart2.png)
 ### Fare vs fuel cost by time range
 ![Fare vs fuel cost by time range](bolt_chart3.png)
-### [Rides completed vs Bolt fare
+### Rides completed vs Bolt fare
 ![Rides completed vs Bolt fare](bolt_chart4.png)
 ### Vehicle type vs fare and fuel cost
 ![Vehicle type vs fare and fuel cost](bolt_chart5.png)
