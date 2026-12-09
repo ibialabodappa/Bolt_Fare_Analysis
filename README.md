@@ -1,4 +1,3 @@
-# Bolt_Fare_Analysis
 
 # Bolt Fare Pricing and Driver Earnings in Port Harcourt
 
@@ -76,12 +75,17 @@ The **low (worst-case) fuel efficiency** estimate was used throughout, giving a 
 | Average vehicle efficiency | 7.69 km/L |
 
 ## Visualisations
-
+### Revenue by time of day
 ![Revenue by time of day](bolt_chart1.png)
+### Revenue by vehicle model
 ![Revenue by vehicle model](bolt_chart2.png)
+### Fare vs fuel cost by time range
 ![Fare vs fuel cost by time range](bolt_chart3.png)
+### [Rides completed vs Bolt fare
 ![Rides completed vs Bolt fare](bolt_chart4.png)
+### Vehicle type vs fare and fuel cost
 ![Vehicle type vs fare and fuel cost](bolt_chart5.png)
+### Estimated fuel cost vs driver take-home
 ![Estimated fuel cost vs driver take-home](bolt_chart6.png)
 
 ### Interactive Dashboard
