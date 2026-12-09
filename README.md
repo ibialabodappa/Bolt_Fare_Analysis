@@ -77,16 +77,16 @@ The **low (worst-case) fuel efficiency** estimate was used throughout, giving a 
 
 ## Visualisations
 
-![Revenue by time of day](images/bolt_chart1.png)
-![Revenue by vehicle model](images/bolt_chart2.png)
-![Fare vs fuel cost by time range](images/bolt_chart3.png)
-![Rides completed vs Bolt fare](images/bolt_chart4.png)
-![Vehicle type vs fare and fuel cost](images/bolt_chart5.png)
-![Estimated fuel cost vs driver take-home](images/bolt_chart6.png)
+![Revenue by time of day](bolt_chart1.png)
+![Revenue by vehicle model](bolt_chart2.png)
+![Fare vs fuel cost by time range](bolt_chart3.png)
+![Rides completed vs Bolt fare](bolt_chart4.png)
+![Vehicle type vs fare and fuel cost](bolt_chart5.png)
+![Estimated fuel cost vs driver take-home](bolt_chart6.png)
 
 ### Interactive Dashboard
 
-![Interactive Excel dashboard](images/bolt_dashbord.png)
+![Interactive Excel dashboard](bolt_dashbord.png)
 
 ## Interpretation
 
